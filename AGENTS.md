@@ -186,6 +186,12 @@ aborts before opening its pull request if the install becomes frozen again after
 writes an override, and no other test would notice, so the workflow text is asserted directly. The
 same workflow runs it.
 
+`tests/scripts/commit-message-case.test.sh` covers the commit subjects every automation workflow
+generates. A workflow's `commit-message:` lands on the pull request it opens, so a capitalised subject
+there fails `commitlint` on a pull request no human wrote, and a workflow that states none falls back to
+the title. Workflows the template sync owns are skipped, because the sync would revert an edit to them.
+The same workflow runs it.
+
 ### Static Analysis
 
 ```bash
