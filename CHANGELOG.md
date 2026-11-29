@@ -1,3 +1,9 @@
+# [1.12.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.11.0...v1.12.0) (2026-11-29)
+
+### Bug Fixes
+
+* **deps:** fix pnpm audit ([00667ce](https://github.com/ashcoft/nextcloud-photo-editor/commit/00667ce2de3533566d9b24982e6e061c83f00c7e))
+
 # [1.11.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.10.0...v1.11.0) (2026-11-22)
 
 ### Bug Fixes
