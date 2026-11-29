@@ -220,6 +220,14 @@ job aborts with `ERR_PNPM_LOCKFILE_CONFIG_MISMATCH` before it can open its pull 
 flags any install that is not lockfile-frozen, so that line carries `# NOSONAR`: regenerating the
 lockfile is the job's purpose, and the result is reviewed in a pull request.
 
+The automations that open pull requests (`pnpm-audit.yml`, `photocraft-update.yml`, `rector.yml`,
+`update-nextcloud-ocp.yml`) authenticate with `GITHUB_TOKEN`. GitHub refuses that token for pull request
+creation unless the repository has *Allow GitHub Actions to create and approve pull requests* enabled
+(`can_approve_pull_request_reviews`), and `pull-requests: write` in a workflow cannot stand in for the
+switch. The job then pushes its branch and dies with `GitHub Actions is not permitted to create or
+approve pull requests`. A run with nothing to propose passes either way, so the misconfiguration hides
+until the automation first has a diff, which can be weeks.
+
 ### Action pinning
 
 Third-party actions are pinned to a full commit SHA, with the release it corresponds to in a trailing
