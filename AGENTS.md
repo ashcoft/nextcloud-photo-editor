@@ -188,8 +188,9 @@ same workflow runs it.
 
 `tests/scripts/commit-message-case.test.sh` covers the commit subjects every automation workflow
 generates. A workflow's `commit-message:` lands on the pull request it opens, so a capitalised subject
-there fails `commitlint` on a pull request no human wrote. Workflows the template sync owns are skipped,
-because the sync would revert an edit to them. The same workflow runs it.
+there fails `commitlint` on a pull request no human wrote, and a workflow that states none falls back to
+the title. Workflows the template sync owns are skipped, because the sync would revert an edit to them.
+The same workflow runs it.
 
 ### Static Analysis
 

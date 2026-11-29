@@ -2,27 +2,26 @@
 #
 # Guards the commit subjects the automation workflows generate.
 #
-# `commitlint.config.js` rejects sentence-case, start-case, pascal-case and
-# upper-case subjects. A workflow's `commit-message:` becomes a commit on the
-# pull request it opens, so a capitalised subject there fails the `commitlint`
-# check on a pull request no human wrote - which is how the scheduled pnpm audit
-# run failed with "subject must not be sentence-case".
+# `commitlint.config.js` rejects sentence-case subjects, and a workflow's
+# `commit-message:` becomes a commit on the pull request it opens, so a
+# capitalised subject there fails `commitlint` on a pull request no human wrote.
+# `create-pull-request` derives the commit subject from the pull request title
+# when no `commit-message:` is given, so every workflow that opens a pull request
+# has to state one.
 #
-# Unlike Dependabot's commits, these subjects are ours to word, so the fix is to
-# write them in lower case rather than to relax the rule.
-#
-# The check is a proxy for `subject-case`: it only rejects a subject that starts
-# with a capital, which is the shape that actually occurred. It does not reimplement
+# The case check is a proxy for `subject-case`: it only rejects a subject that
+# starts with a capital, which is the shape that occurred. It does not reimplement
 # commitlint's four case tests, so it will not catch a pascal-case word later in an
 # otherwise lower-case subject.
 set -uo pipefail
+shopt -s nullglob
 
 repo_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 workflows_dir="${repo_root}/.github/workflows"
 
 # Files the workflow-template sync owns: it copies these from nextcloud/.github
-# and would revert an edit here. Their subjects have to be fixed upstream, so
-# they are not this repository's to assert.
+# and would revert an edit here, so their subjects are not this repository's to
+# assert.
 template_managed="update-nextcloud-ocp.yml sync-workflow-templates.yml"
 
 failures=0
@@ -37,18 +36,29 @@ is_template_managed() {
     return 1
 }
 
+# unquote <value> strips one layer of single or double quotes, whichever the
+# value is wrapped in.
+unquote() {
+    case "$1" in
+        \'*\' | \"*\") printf '%s' "${1:1:${#1}-2}" ;;
+        *) printf '%s' "$1" ;;
+    esac
+}
+
 checked=0
-for workflow in "${workflows_dir}"/*.yml; do
+for workflow in "${workflows_dir}"/*.yml "${workflows_dir}"/*.yaml; do
     name="$(basename "${workflow}")"
     is_template_managed "${name}" && continue
 
-    # The value is single-quoted and may contain `${{ }}`, so strip the quotes
-    # rather than trying to parse YAML.
+    if grep -q 'peter-evans/create-pull-request' "${workflow}" &&
+        ! grep -qE '^[[:space:]]*commit-message:' "${workflow}"; then
+        fail "${name}: opens a pull request without a commit-message, so the subject falls back to the title"
+    fi
+
     while IFS= read -r line; do
         message="${line#*commit-message:}"
         message="${message#"${message%%[![:space:]]*}"}"
-        message="${message%\'}"
-        message="${message#\'}"
+        message="$(unquote "${message}")"
 
         # `type(scope)!: subject` -> subject.
         subject="${message#*: }"
