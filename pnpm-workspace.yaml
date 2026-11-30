@@ -26,7 +26,7 @@ overrides:
   # fires (GHSA-3g3m-2fjr-6pw4). test-exclude pins ^10 and Jest's own consumers
   # pin ^13, so the range is lifted to the patched line. glob 14 keeps the same
   # CommonJS build and `glob`/`globSync` API those consumers use.
-  'glob@>=9.0.0 <=14.0.1': '^14.0.2'
+  'glob@>=9.0.0 <=14.0.1': '^15.0.0'
 
 # allowBuilds replaces onlyBuiltDependencies/ignoredBuiltDependencies, and
 # strictDepBuilds now defaults to true, so a skipped build fails the install.
