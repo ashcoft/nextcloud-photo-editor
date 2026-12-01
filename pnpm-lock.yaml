@@ -277,7 +277,7 @@ importers:
         version: 10.16.0(jiti@2.6.1)(supports-color@8.1.1)
       eslint-plugin-vue:
         specifier: ^10.12.0
-        version: 10.13.0(@typescript-eslint/parser@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(vue-eslint-parser@10.4.2(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1))
+        version: 10.13.0(@typescript-eslint/parser@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(vue-eslint-parser@10.5.0(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1))
       jest:
         specifier: ^30.0.0
         version: 30.5.2(@types/node@26.6.11)(supports-color@8.1.1)
@@ -319,7 +319,7 @@ importers:
         version: 8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
       vue-eslint-parser:
         specifier: ^10.4.2
-        version: 10.4.2(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 10.5.0(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)
       vue-loader:
         specifier: ^17.4.2
         version: 17.4.2(@vue/compiler-sfc@3.5.46)(vue@3.5.46(@typescript/typescript6@6.0.2))(webpack@5.113.0)
@@ -328,7 +328,7 @@ importers:
         version: 3.3.14(@typescript/typescript6@6.0.2)
       webpack:
         specifier: ^5.100.0
-        version: 5.113.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack-cli@7.3.1)
+        version: 5.113.0(postcss@8.5.33)(webpack-cli@7.3.1)
       webpack-cli:
         specifier: ^7.0.0
         version: 7.3.1(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0)
@@ -4962,11 +4962,6 @@ packages:
     engines: {node: '>=16.20.0'}
     hasBin: true
 
-  uglify-js@3.19.3:
-    resolution: {integrity: sha512-v3Xu+yuwBXisp6QYTcH4UbH+xYJXqnq2m/LtQVWKWzYc1iehYnLixoQDN9FH6/j9/oybfd6W9Ghwkl8+UMKTKQ==}
-    engines: {node: '>=0.8.0'}
-    hasBin: true
-
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
@@ -5077,8 +5072,8 @@ packages:
   vue-component-type-helpers@3.3.14:
     resolution: {integrity: sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==}
 
-  vue-eslint-parser@10.4.2:
-    resolution: {integrity: sha512-WMpzulb50kb6snghzoGzS++62wcOszAk/piYcnvzdStM8Wni/BmogYltpoOFv2eK9hDbXxvwFQgnwZGpAoUfpA==}
+  vue-eslint-parser@10.5.0:
+    resolution: {integrity: sha512-syQU9ypsx0i1DP1N++EjRjQAddUaSg5lifLXFP7OelF3jye96Utw/t/95wLTFrLQqFrQglAwiuUVNCbg+wRSqw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
@@ -7735,7 +7730,7 @@ snapshots:
       '@babel/core': 8.1.4
       find-up: 5.0.0
     optionalDependencies:
-      webpack: 5.113.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack-cli@7.3.1)
+      webpack: 5.113.0(postcss@8.5.33)(webpack-cli@7.3.1)
 
   babel-plugin-istanbul@8.0.0:
     dependencies:
@@ -8032,7 +8027,7 @@ snapshots:
       postcss-value-parser: 4.2.0
       semver: 7.8.6
     optionalDependencies:
-      webpack: 5.113.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack-cli@7.3.1)
+      webpack: 5.113.0(postcss@8.5.33)(webpack-cli@7.3.1)
 
   css-tree@2.3.1:
     dependencies:
@@ -8210,7 +8205,7 @@ snapshots:
 
   escape-string-regexp@5.0.0: {}
 
-  eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(vue-eslint-parser@10.4.2(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)):
+  eslint-plugin-vue@10.13.0(@typescript-eslint/parser@8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(vue-eslint-parser@10.5.0(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))
       eslint: 10.16.0(jiti@2.6.1)(supports-color@8.1.1)
@@ -8218,7 +8213,7 @@ snapshots:
       nth-check: 2.1.1
       postcss-selector-parser: 7.2.1
       semver: 7.8.6
-      vue-eslint-parser: 10.4.2(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)
+      vue-eslint-parser: 10.5.0(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)
       xml-name-validator: 5.0.0
     optionalDependencies:
       '@typescript-eslint/parser': 8.74.0(@typescript/typescript6@6.0.2)(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
@@ -9318,15 +9313,14 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.14.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack@5.113.0):
+  minimizer-webpack-plugin@5.14.0(postcss@8.5.33)(webpack@5.113.0):
     dependencies:
       jest-worker: 27.5.1
       schema-utils: 4.8.3(webpack@5.113.0)
       terser: 5.51.2
-      webpack: 5.113.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack-cli@7.3.1)
+      webpack: 5.113.0(postcss@8.5.33)(webpack-cli@7.3.1)
     optionalDependencies:
       postcss: 8.5.33
-      uglify-js: 3.19.3
 
   ms@2.1.3: {}
 
@@ -9891,7 +9885,7 @@ snapshots:
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack-cli@7.3.1)
+      webpack: 5.113.0(postcss@8.5.33)(webpack-cli@7.3.1)
 
   semantic-release@26.0.1(supports-color@8.1.1):
     dependencies:
@@ -10056,7 +10050,7 @@ snapshots:
 
   style-loader@4.0.0(webpack@5.113.0):
     dependencies:
-      webpack: 5.113.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack-cli@7.3.1)
+      webpack: 5.113.0(postcss@8.5.33)(webpack-cli@7.3.1)
 
   stylelint-config-html@2.0.0(postcss-html@2.0.1(postcss@8.5.33))(stylelint@18.1.0):
     dependencies:
@@ -10229,7 +10223,7 @@ snapshots:
       picomatch: 4.0.7
       source-map: 0.7.6
       typescript: '@typescript/typescript6@6.0.2'
-      webpack: 5.113.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack-cli@7.3.1)
+      webpack: 5.113.0(postcss@8.5.33)(webpack-cli@7.3.1)
 
   tsconfig-paths@4.2.0:
     dependencies:
@@ -10304,9 +10298,6 @@ snapshots:
       '@typescript/typescript-sunos-x64': 7.0.2
       '@typescript/typescript-win32-arm64': 7.0.2
       '@typescript/typescript-win32-x64': 7.0.2
-
-  uglify-js@3.19.3:
-    optional: true
 
   undici-types@8.9.0: {}
 
@@ -10416,7 +10407,7 @@ snapshots:
 
   vue-component-type-helpers@3.3.14: {}
 
-  vue-eslint-parser@10.4.2(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1):
+  vue-eslint-parser@10.5.0(eslint@10.16.0(jiti@2.6.1)(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
       eslint: 10.16.0(jiti@2.6.1)(supports-color@8.1.1)
@@ -10433,7 +10424,7 @@ snapshots:
       chalk: 4.1.2
       hash-sum: 2.0.0
       watchpack: 2.6.3
-      webpack: 5.113.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack-cli@7.3.1)
+      webpack: 5.113.0(postcss@8.5.33)(webpack-cli@7.3.1)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.46
       vue: 3.5.46(@typescript/typescript6@6.0.2)
@@ -10501,7 +10492,7 @@ snapshots:
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack-cli@7.3.1)
+      webpack: 5.113.0(postcss@8.5.33)(webpack-cli@7.3.1)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 5.5.0
@@ -10515,7 +10506,7 @@ snapshots:
 
   webpack-sources@3.7.1: {}
 
-  webpack@5.113.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack-cli@7.3.1):
+  webpack@5.113.0(postcss@8.5.33)(webpack-cli@7.3.1):
     dependencies:
       '@types/estree': 1.0.10
       '@types/json-schema': 7.0.15
@@ -10528,7 +10519,7 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.11
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.14.0(postcss@8.5.33)(uglify-js@3.19.3)(webpack@5.113.0)
+      minimizer-webpack-plugin: 5.14.0(postcss@8.5.33)(webpack@5.113.0)
       schema-utils: 4.8.3(webpack@5.113.0)
       tapable: 2.3.4
       watchpack: 2.6.4
