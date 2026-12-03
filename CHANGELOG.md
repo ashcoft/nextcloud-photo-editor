@@ -1,3 +1,9 @@
+# [1.13.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.12.0...v1.13.0) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** update vue-dependencies to v3.5.47 ([724d384](https://github.com/ashcoft/nextcloud-photo-editor/commit/724d38474d0a0ecb4088ffcdc736283ca564384f))
+
 # [1.12.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.11.0...v1.12.0) (2026-11-29)
 
 ### Bug Fixes
