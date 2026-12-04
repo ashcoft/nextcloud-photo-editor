@@ -24,7 +24,7 @@ overrides:
   #   11.0.8)
   # - Prototype Pollution (CVE-2026-141514, fixed in 11.0.10)
   # The consumers pull ^9/^10, so the range is lifted to the patched line.
-  'minimatch@>=7.4.0 <=11.0.7': '^11.0.10'
+  'minimatch@<11.0.8': '^11.0.10'
   # Security: ws < 8.23.0 has memory exhaustion DoS via unbounded automatic
   # pong responses (GHSA-37g9-w4hg-h9qr, fixed in 8.23.0). jest-environment-
   # jsdom pulls ws through jsdom, so the range is lifted to the patched line.
