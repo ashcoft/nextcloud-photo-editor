@@ -1,3 +1,9 @@
+# [1.15.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.14.0...v1.15.0) (2026-12-05)
+
+### Bug Fixes
+
+* **deps:** lift minimatch 11.0.8 to 11.0.10 ([e119048](https://github.com/ashcoft/nextcloud-photo-editor/commit/e119048899703f984dabdb3127336c4bb1dc4996))
+
 # [1.14.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.13.0...v1.14.0) (2026-12-04)
 
 ### Bug Fixes
