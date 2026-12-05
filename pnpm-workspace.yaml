@@ -16,15 +16,17 @@ minimumReleaseAge: 0
 # pick core 8, and jest stops stripping TypeScript.
 overrides:
   '@babel/core': '^8.0.0'
-  # Security: minimatch <= 11.0.7 has multiple vulnerabilities:
+  # Security: every minimatch below 11.0.10 is vulnerable to something:
   # - Quadratic compile time for long wildcard patterns (GHSA-cf2h-pxjq-68xw,
   #   fixed in 11.0.7)
   # - minimatch.escape() output mismatch (GHSA-c859-jr93-m5j4, fixed in 11.0.8)
   # - Global pattern cache memory exhaustion (GHSA-hqmv-qgp3-jx75, fixed in
   #   11.0.8)
-  # - Prototype Pollution (CVE-2026-141514, fixed in 11.0.10)
-  # The consumers pull ^9/^10, so the range is lifted to the patched line.
-  'minimatch@<11.0.8': '^11.0.10'
+  # - Prototype pollution through the shared matcher cache (CVE-2026-141514 /
+  #   GHSA-3924-r96c-gp9w, fixed in 11.0.10; 11.0.6-11.0.9 are affected)
+  # Most consumers pull ^9/^10, and nx pins 11.0.8 exactly, so the whole range
+  # below the patched release is lifted rather than only the pre-11.0.8 line.
+  'minimatch@<11.0.10': '^11.0.10'
   # Security: ws < 8.23.0 has memory exhaustion DoS via unbounded automatic
   # pong responses (GHSA-37g9-w4hg-h9qr, fixed in 8.23.0). jest-environment-
   # jsdom pulls ws through jsdom, so the range is lifted to the patched line.
