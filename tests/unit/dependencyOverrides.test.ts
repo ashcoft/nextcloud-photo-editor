@@ -8,10 +8,11 @@ import path from 'path'
 
 const LOCKFILE = path.resolve(__dirname, '../../pnpm-lock.yaml')
 
-// The first version that fixes GHSA-g3hv-75wg-m249. The advisory has no fixed
-// 9.x or 10.x, so the pnpm override in pnpm-workspace.yaml lifts every
+// The first release that fixes every known minimatch advisory, including the
+// shared matcher cache prototype pollution in 11.0.6-11.0.9
+// (GHSA-3924-r96c-gp9w). The pnpm override in pnpm-workspace.yaml lifts every
 // consumer to this line.
-const MINIMATCH_FIRST_PATCHED = '11.0.1'
+const MINIMATCH_FIRST_PATCHED = '11.0.10'
 
 function parse(version: string): number[] {
   return version.split('.').map(Number)
@@ -78,5 +79,28 @@ describe('dependency security overrides', () => {
     const floor = target.match(/\d+\.\d+\.\d+/)?.[0]
     expect(floor).toBeDefined()
     expect(isBelow(floor!, MINIMATCH_FIRST_PATCHED)).toBe(false)
+
+    // The selector matters as much as the target: a bound below the patched
+    // line leaves exact pins such as nx's `minimatch: 11.0.8` outside the
+    // override, and the lockfile resolves the vulnerable release even though
+    // the target is correct.
+    const selector = overrides.match(/minimatch@<([\d.]+):/)
+    expect(selector).not.toBeNull()
+    expect(isBelow(selector![1], MINIMATCH_FIRST_PATCHED)).toBe(false)
+  })
+
+  it('detects a vulnerable minimatch pinned by an exact dependency', () => {
+    // Regression for the shape that slipped through: nx pins 11.0.8 while the
+    // override only covered the pre-11.0.8 line.
+    const synthetic = [
+      '  minimatch@11.0.10:',
+      '  nx@24.1.1:',
+      '    dependencies:',
+      '      minimatch: 11.0.8',
+    ].join('\n')
+
+    const versions = resolvedMinimatchVersions(synthetic)
+    expect(versions).toEqual(['11.0.10', '11.0.8'])
+    expect(versions.filter(v => isBelow(v, MINIMATCH_FIRST_PATCHED))).toEqual(['11.0.8'])
   })
 })
