@@ -36,6 +36,7 @@ const SHA_A = 'f3bbb056a1b2c3d4e5f60718293a4b5c6d7e8f90'
 const SHA_B = '33d7b85b1a2c3d4e5f60718293a4b5c6d7e8f901'
 const DEPENDABOT_BUMP = `chore(actions): Bump github/codeql-action/init from ${SHA_A} to ${SHA_B}`
 const DEPENDABOT_GROUP = 'chore(deps): Bump the vue-dependencies group with 2 updates'
+const OCP_UPDATE = 'chore(dev-deps): Bump nextcloud/ocp package'
 
 describe('commitlint exemption for updater commits', () => {
   it('accepts Dependabot\'s unmodified bump commit', () => {
@@ -44,6 +45,10 @@ describe('commitlint exemption for updater commits', () => {
 
   it('accepts Dependabot\'s grouped update commit', () => {
     expect(lint(DEPENDABOT_GROUP).code).toBe(0)
+  })
+
+  it('accepts the nextcloud/ocp updater commit', () => {
+    expect(lint(OCP_UPDATE).code).toBe(0)
   })
 
   it('relaxes the rules only for the updater prefix, not for every commit', () => {
