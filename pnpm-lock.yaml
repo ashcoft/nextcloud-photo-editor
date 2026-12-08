@@ -329,10 +329,10 @@ importers:
         version: 3.4.1(@typescript/typescript6@6.0.2)
       webpack:
         specifier: ^5.100.0
-        version: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.2)
+        version: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.3)
       webpack-cli:
         specifier: ^7.0.0
-        version: 7.3.2(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0)
+        version: 7.3.3(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0)
 
 packages:
 
@@ -5072,8 +5072,8 @@ packages:
     resolution: {integrity: sha512-VwddBukDzu71offAQR975unBIGqfKZpM+8ZX6ySk8nYhVoo5CYaZyzt3YBvYtRtO+aoGlqxPg/B87NGVZ/fu6g==}
     engines: {node: '>=12'}
 
-  webpack-cli@7.3.2:
-    resolution: {integrity: sha512-YHSjpICQcu4cWsz0KsQVDrXuCYPs2O4r7TqY3tIZEiriAzaYKm9C9Lm87BRTmnR9m5wX8C1ivnGz/b3P+LKPzw==}
+  webpack-cli@7.3.3:
+    resolution: {integrity: sha512-oAceugsrptqM8+nPAfIh0MNBAbdm16PnH/+cOoLn1i9LZZU7jztYiqpcQm+ixlM/8lNCNtUPRdg9hYgLdwklsw==}
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
@@ -7569,7 +7569,7 @@ snapshots:
       '@babel/core': 8.1.5
       find-up: 5.0.0
     optionalDependencies:
-      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.2)
+      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.3)
 
   babel-plugin-istanbul@8.0.0:
     dependencies:
@@ -7866,7 +7866,7 @@ snapshots:
       postcss-value-parser: 4.2.0
       semver: 7.8.6
     optionalDependencies:
-      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.2)
+      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.3)
 
   css-tree@2.3.1:
     dependencies:
@@ -9156,7 +9156,7 @@ snapshots:
       jest-worker: 27.5.1
       schema-utils: 4.8.3(webpack@5.113.0)
       terser: 5.51.4
-      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.2)
+      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.3)
     optionalDependencies:
       postcss: 8.5.34
 
@@ -9723,7 +9723,7 @@ snapshots:
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.2)
+      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.3)
 
   semantic-release@26.0.2(supports-color@8.1.1):
     dependencies:
@@ -9888,7 +9888,7 @@ snapshots:
 
   style-loader@4.0.0(webpack@5.113.0):
     dependencies:
-      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.2)
+      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.3)
 
   stylelint-config-html@2.0.0(postcss-html@2.0.1(postcss@8.5.34))(stylelint@18.2.0):
     dependencies:
@@ -10061,7 +10061,7 @@ snapshots:
       picomatch: 4.0.7
       source-map: 0.7.6
       typescript: '@typescript/typescript6@6.0.2'
-      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.2)
+      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.3)
 
   tsconfig-paths@4.2.0:
     dependencies:
@@ -10262,7 +10262,7 @@ snapshots:
       chalk: 4.1.2
       hash-sum: 2.0.0
       watchpack: 2.6.3
-      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.2)
+      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.3)
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.47
       vue: 3.5.47(@typescript/typescript6@6.0.2)
@@ -10323,14 +10323,14 @@ snapshots:
 
   webidl-conversions@7.0.0: {}
 
-  webpack-cli@7.3.2(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0):
+  webpack-cli@7.3.3(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0):
     dependencies:
       '@discoveryjs/json-ext': 1.1.0
       commander: 14.0.3
       envinfo: 7.21.0
       interpret: 3.1.1
       rechoir: 1.0.0
-      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.2)
+      webpack: 5.113.0(postcss@8.5.34)(webpack-cli@7.3.3)
       webpack-merge: 6.0.1
     optionalDependencies:
       js-yaml: 5.5.0
@@ -10344,7 +10344,7 @@ snapshots:
 
   webpack-sources@3.7.1: {}
 
-  webpack@5.113.0(postcss@8.5.34)(webpack-cli@7.3.2):
+  webpack@5.113.0(postcss@8.5.34)(webpack-cli@7.3.3):
     dependencies:
       '@types/estree': 1.0.10
       '@types/json-schema': 7.0.15
@@ -10363,7 +10363,7 @@ snapshots:
       watchpack: 2.6.4
       webpack-sources: 3.7.1
     optionalDependencies:
-      webpack-cli: 7.3.2(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0)
+      webpack-cli: 7.3.3(js-yaml@5.5.0)(json5@2.2.3)(webpack@5.113.0)
     transitivePeerDependencies:
       - '@minify-html/node'
       - '@napi-rs/image'
