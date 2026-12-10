@@ -2,7 +2,7 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/ashcoft/nextcloud-photo-editor)](https://github.com/ashcoft/nextcloud-photo-editor/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Powered by PhotoCraft](https://img.shields.io/badge/Powered%20by-PhotoCraft-2f7bf5)](https://github.com/storytold/photocraft)
+[![Powered by PhotoCraft](https://img.shields.io/badge/Powered%20by-PhotoCraft%200.23.1-2f7bf5)](https://github.com/storytold/photocraft)
 
 [![Node tests](https://img.shields.io/github/actions/workflow/status/ashcoft/nextcloud-photo-editor/node-test.yml?label=tests)](https://github.com/ashcoft/nextcloud-photo-editor/actions/workflows/node-test.yml)
 [![E2E tests](https://img.shields.io/github/actions/workflow/status/ashcoft/nextcloud-photo-editor/e2e.yml?label=e2e)](https://github.com/ashcoft/nextcloud-photo-editor/actions/workflows/e2e.yml)
