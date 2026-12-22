@@ -1,3 +1,10 @@
+# [1.18.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.17.0...v1.18.0) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency @nextcloud/l10n to v4 ([b58c345](https://github.com/ashcoft/nextcloud-photo-editor/commit/b58c345cabdf20c314e90800eb88b0244e1b13ac))
+* **deps:** update vue-dependencies ([fe54d5b](https://github.com/ashcoft/nextcloud-photo-editor/commit/fe54d5be819b80ea4ad98c5475ba40553e3ab785))
+
 # [1.17.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.16.0...v1.17.0) (2026-12-20)
 
 ### Bug Fixes
