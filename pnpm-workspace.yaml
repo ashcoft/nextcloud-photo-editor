@@ -30,6 +30,7 @@ overrides:
   # CommonJS build and `glob`/`globSync` API those consumers use.
   'glob@>=9.0.0 <=14.0.1': '^15.0.0'
 
+  axios: 1.22.0
 # allowBuilds replaces onlyBuiltDependencies/ignoredBuiltDependencies, and
 # strictDepBuilds now defaults to true, so a skipped build fails the install.
 # @parcel/watcher is an optional native watcher from jest-haste-map; its
