@@ -186,6 +186,7 @@ overrides:
   minimatch@<11.0.10: ^11.0.10
   ws@>=8.0.0 <8.23.0: ^8.23.0
   glob@>=9.0.0 <=14.0.1: ^15.0.0
+  axios: ^1.22.0
 
 patchedDependencies:
   deepmerge@4.3.1: dc34ed511d2dc9da327749396152d97d4a27f02541d8ba50b414a4852e4f84a7
@@ -2458,7 +2459,7 @@ packages:
     resolution: {integrity: sha512-aR99oXhpEDGo0UuAlYcn2iGRds30k366Zfa05XWScR9QaQD4JYiP3/1Qt1u7YlefUOK+cn0CcwoL1oefavQUlQ==}
     deprecated: axios-retry is no longer maintained. See https://github.com/softonic/axios-retry for alternatives.
     peerDependencies:
-      axios: 0.x || 1.x
+      axios: ^1.22.0
 
   axios@1.23.0:
     resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
@@ -5069,6 +5070,7 @@ packages:
   webdav@5.12.0:
     resolution: {integrity: sha512-xwWtYNRaOS1fu7tenc0liSmuEemwydzyFCxwnBxcWThIqQ6SldT6XNhaJAWewIz6uBIA84GdR402fCEe/ZfuzA==}
     engines: {node: '>=14'}
+    deprecated: 'This version of WebDAV contains critical vulnerabilities: please upgrade to at least 5.12.1'
 
   webidl-conversions@7.0.0:
     resolution: {integrity: sha512-VwddBukDzu71offAQR975unBIGqfKZpM+8ZX6ySk8nYhVoo5CYaZyzt3YBvYtRtO+aoGlqxPg/B87NGVZ/fu6g==}
