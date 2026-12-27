@@ -31,6 +31,8 @@ overrides:
   'glob@>=9.0.0 <=14.0.1': '^15.0.0'
 
   'axios': '^1.22.0'
+  domutils@>=1.0.0 <=4.0.2: ^4.1.0
+  parse5@>=7.0.0 <8.1.1: ^8.1.1
 # allowBuilds replaces onlyBuiltDependencies/ignoredBuiltDependencies, and
 # strictDepBuilds now defaults to true, so a skipped build fails the install.
 # @parcel/watcher is an optional native watcher from jest-haste-map; its
