@@ -29,6 +29,13 @@ overrides:
   # pin ^13, so the range is lifted to the patched line. glob 14 keeps the same
   # CommonJS build and `glob`/`globSync` API those consumers use.
   'glob@>=9.0.0 <=14.0.1': '^15.0.0'
+  # Security: domutils 3.1.0-4.0.2 (CVE-2026-145165, CVE-2026-145168,
+  # CVE-2026-145158) is fixed in 4.1.0 and has no 3.x patch. Both consumers,
+  # postcss-html and cli-highlight, reach it through htmlparser2 9, whose latest
+  # parents still pin htmlparser2 ^9, so the range is lifted here. domutils 4 is
+  # ESM-only and pulls domhandler 6, but it only dispatches on `node.type`, so
+  # the domhandler 5 trees htmlparser2 builds are still read correctly.
+  'domutils@>=3.1.0 <=4.0.2': '^4.1.0'
 
   'axios': '^1.22.0'
 # allowBuilds replaces onlyBuiltDependencies/ignoredBuiltDependencies, and
