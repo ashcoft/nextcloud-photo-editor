@@ -19,7 +19,7 @@ overrides:
   # Most consumers pull ^9/^10 and nx pins 11.0.8 exactly, so the bound has to
   # reach past every release below the patched line; a narrower one leaves the
   # exact pin outside the override.
-  'minimatch@<11.0.10': '^11.0.10'
+  'minimatch@<11.0.25': '^11.0.31'
   # Security: ws < 8.23.0 has memory exhaustion DoS via unbounded automatic
   # pong responses (GHSA-37g9-w4hg-h9qr, fixed in 8.23.0). jest-environment-
   # jsdom pulls ws through jsdom, so the range is lifted to the patched line.
