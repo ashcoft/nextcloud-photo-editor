@@ -1,3 +1,9 @@
+# [1.19.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.18.0...v1.19.0) (2026-12-31)
+
+### Bug Fixes
+
+* **deps:** raise glob, minimatch, glob-match, ws and js-yaml pins ([#286](https://github.com/ashcoft/nextcloud-photo-editor/issues/286)) ([8d980b2](https://github.com/ashcoft/nextcloud-photo-editor/commit/8d980b210dc2019743f33f668f9addfec9a64528))
+
 # [1.18.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.17.0...v1.18.0) (2026-12-22)
 
 ### Bug Fixes
