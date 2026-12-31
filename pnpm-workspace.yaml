@@ -18,19 +18,30 @@ overrides:
   '@babel/core': '^8.0.0'
   # Most consumers pull ^9/^10 and nx pins 11.0.8 exactly, so the bound has to
   # reach past every release below the patched line; a narrower one leaves the
-  # exact pin outside the override.
-  'minimatch@<11.0.10': '^11.0.10'
-  # Security: ws < 8.23.0 has memory exhaustion DoS via unbounded automatic
-  # pong responses (GHSA-37g9-w4hg-h9qr, fixed in 8.23.0). jest-environment-
-  # jsdom pulls ws through jsdom, so the range is lifted to the patched line.
-  'ws@>=8.0.0 <8.23.0': '^8.23.0'
-  # Security: glob < 14.0.2 keeps walking the filesystem after its AbortSignal
-  # fires (GHSA-3g3m-2fjr-6pw4). test-exclude pins ^10 and Jest's own consumers
-  # pin ^13, so the range is lifted to the patched line. glob 14 keeps the same
-  # CommonJS build and `glob`/`globSync` API those consumers use.
-  'glob@>=9.0.0 <=14.0.1': '^15.0.0'
+  # exact pin outside the override. 11.0.25 is the patched line for the
+  # globparts amplification (GHSA-g3hv-75wg-m249), mergeRows CPU
+  # (GHSA-p9q2-3w37-w9wr) and DFA cache retention advisories.
+  'minimatch@<11.0.25': '^11.0.31'
+  # Security: the glob-matching DFA cache helper behind minimatch 11.1x.
+  '@isaacs/nonrecursive-glob-match@<1.1.11': '^1.1.14'
+  # Security: ws < 8.23.4 has memory exhaustion DoS via unbounded automatic
+  # pong responses (GHSA-37g9-w4hg-h9qr) plus the decompression and frame
+  # parsing DoS advisories. jest-environment-jsdom pulls ws through jsdom, so
+  # the range is lifted to the patched line.
+  'ws@>=8.0.0 <8.23.4': '^8.23.4'
+  # Security: glob < 15.0.14 is affected by the AbortSignal cancellation bypass
+  # (GHSA-3g3m-2fjr-6pw4), the unescaped-directory ignore pattern issue
+  # (GHSA-ph72-6qx5-m2gq) and the literal-prefix bypass (GHSA-w4g8-mp59-hhc3).
+  # test-exclude pins ^10 and Jest's own consumers pin ^13, so the range is
+  # lifted to the patched line. glob 15 keeps the `glob`/`globSync` API those
+  # consumers use.
+  'glob@>=9.0.0 <15.0.14': '^15.0.20'
 
   'axios': '^1.22.0'
+  # Security: js-yaml 3.x < 3.15.3 and 4.x < 4.3.3 are affected; 5.x is already
+  # patched and is left on whatever the consumers resolve.
+  'js-yaml@^3': '3.15.3'
+  'js-yaml@^4': '4.3.3'
 # allowBuilds replaces onlyBuiltDependencies/ignoredBuiltDependencies, and
 # strictDepBuilds now defaults to true, so a skipped build fails the install.
 # @parcel/watcher is an optional native watcher from jest-haste-map; its
