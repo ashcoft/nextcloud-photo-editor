@@ -48,7 +48,7 @@ overrides:
   # Security: js-yaml 3.x < 3.15.3 and 4.x < 4.3.3 are affected; 5.x is already
   # patched and is left on whatever the consumers resolve.
   'js-yaml@^3': '3.15.3'
-  'js-yaml@^4': '5.6.2'
+  'js-yaml@^4': '5.7.0'
 # allowBuilds replaces onlyBuiltDependencies/ignoredBuiltDependencies, and
 # strictDepBuilds now defaults to true, so a skipped build fails the install.
 # @parcel/watcher is an optional native watcher from jest-haste-map; its
