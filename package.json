@@ -1,6 +1,6 @@
 {
   "name": "nextcloud-photo-editor",
-  "version": "1.19.0",
+  "version": "1.20.0",
   "private": true,
   "description": "Nextcloud app for photo editing and PSD viewing",
   "packageManager": "pnpm@12.31.0",

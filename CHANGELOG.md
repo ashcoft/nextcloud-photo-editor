@@ -1,3 +1,9 @@
+# [1.20.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.19.0...v1.20.0) (2027-01-01)
+
+### Bug Fixes
+
+* **deps:** override domutils to the patched 4.1.0 line ([#281](https://github.com/ashcoft/nextcloud-photo-editor/issues/281)) ([a5ef744](https://github.com/ashcoft/nextcloud-photo-editor/commit/a5ef7448ca2384a2e9a4cc5f89e3b8cf3207c704))
+
 # [1.19.0](https://github.com/ashcoft/nextcloud-photo-editor/compare/v1.18.0...v1.19.0) (2026-12-31)
 
 ### Bug Fixes
