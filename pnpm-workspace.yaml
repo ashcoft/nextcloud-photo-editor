@@ -15,6 +15,8 @@ minimumReleaseAge: 0
 # the same @babel/core. Without it babel-jest picks core 7 while the presets
 # pick core 8, and jest stops stripping TypeScript.
 overrides:
+  domutils@>=1.0.0 <=4.0.2: ^4.1.0
+  parse5@>=7.0.0 <8.1.1: ^8.1.1
   # Security: domutils 3.1.0-4.0.2 (CVE-2026-145165, CVE-2026-145168,
   # CVE-2026-145158) is fixed in 4.1.0 and has no 3.x patch. Both consumers,
   # postcss-html and cli-highlight, reach it through htmlparser2 9, whose latest
